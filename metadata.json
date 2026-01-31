@@ -1,0 +1,9 @@
+{
+  "name": "Trading Chart Guide AI",
+  "description": "An educational AI companion for analyzing trading charts using Gemini Flash.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "display-capture"
+  ]
+}
